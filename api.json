@@ -1,10 +1,8 @@
 {
-  "category": "ATMOSPHERIC_PHENOMENON",
-
   "meta": {
     "version": "1.0.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-01-14",
+    "last_updated": "2026-02-13",
     "repository": "https://github.com/wyrdness/min-min-lights",
     "maintainers": [
       {
@@ -18,381 +16,111 @@
       "content": "CC-BY-4.0"
     }
   },
-
   "phenomenon": {
     "id": "min-min-lights",
     "name": "Min Min Lights",
-    "aliases": [
-      {
-        "name": "Min Min Light",
-        "meaning": "Singular form; same phenomenon"
-      }
-    ],
+    "aliases": [],
     "category": "ATMOSPHERIC_PHENOMENON",
-    "subcategory": "Ghost Light",
+    "subcategory": "| Status | Notes |",
     "tags": [
-      "australia",
-      "outback",
-      "lights",
-      "atmospheric",
-      "aboriginal",
-      "ghost-light",
-      "likely-explained",
-      "refraction"
+      "folklore",
+      "mythology"
     ],
-    "status": "likely explained",
+    "status": "documented",
     "description": {
-      "summary": "Mysterious light phenomenon in Australian outback (Queensland) that appears to follow or chase observers, disappearing when approached. Likely explained by atmospheric refraction of distant light sources.",
-      "full": "The Min Min Lights are a mysterious light phenomenon reported in the Australian outback, particularly in the Channel Country region of Queensland near Boulia. Witnesses describe floating lights, usually white but sometimes colored, that seem to follow or chase vehicles and people, hovering over the ground and maintaining a constant distance. The lights disappear when directly approached. Aboriginal accounts predate European settlement and attribute spiritual significance to the phenomenon. Modern reports from travelers and locals are numerous and well-documented. Scientific investigation by Professor Jack Pettigrew in 2003 provided a likely explanation: atmospheric refraction, a variant of the Fata Morgana effect, where headlights or other light sources are refracted over the horizon by atmospheric layers. While this explanation accounts for most reports, some cases remain puzzling. The phenomenon is related to other 'ghost lights' worldwide."
+      "summary": "The Min Min Lights are a mysterious light phenomenon reported in the Australian outback, particularly in the Channel Country region of Queensland near Boulia.",
+      "full": "The Min Min Lights are a mysterious light phenomenon reported in the Australian outback, particularly in the Channel Country region of Queensland near Boulia. Witnesses describe floating lights, usually white but sometimes colored, that seem to follow or chase vehicles and people, hovering over the ground and maintaining a constant distance. The lights disappear when directly approached."
     },
     "etymology": {
-      "origin": "Named after the Min Min Hotel, a remote Queensland outback hotel near where early reports originated",
-      "meaning": "Named for location; Min Min Hotel (now ruins)",
-      "first_use": "Early 20th century (European settlement); Aboriginal accounts much older"
+      "origin": "Unknown",
+      "meaning": "To be documented",
+      "first_use": "Unknown"
     }
   },
-
   "classification": {
     "taxonomy": {
       "category": "ATMOSPHERIC_PHENOMENON",
-      "type": "Ghost Light",
-      "subtype": "Likely Atmospheric Refraction",
-      "variant": "Australian Outback"
+      "type": "| Status | Notes |",
+      "subtype": "Unknown",
+      "variant": "Unknown"
     },
-    "related_phenomena": [
-      {
-        "id": "will-o-wisp",
-        "name": "Will-o'-the-Wisp",
-        "relationship": "similar",
-        "description": "European ghost lights; similar appearance and behavior"
-      },
-      {
-        "id": "marfa-lights",
-        "name": "Marfa Lights",
-        "relationship": "similar",
-        "description": "Texas ghost lights; likely same atmospheric refraction mechanism"
-      },
-      {
-        "id": "hessdalen-lights",
-        "name": "Hessdalen Lights",
-        "relationship": "similar",
-        "description": "Norwegian valley lights; different mechanism suspected"
-      },
-      {
-        "id": "fata-morgana",
-        "name": "Fata Morgana",
-        "relationship": "explanation",
-        "description": "Complex atmospheric refraction; likely mechanism for Min Min"
-      }
-    ]
+    "related_phenomena": []
   },
-
   "characteristics": {
-    "appearance": {
-      "colors": [
-        "White (most common)",
-        "Yellow",
-        "Red",
-        "Green (occasional)",
-        "Blue (rare)"
-      ],
-      "shape": "Spherical or oval light; sometimes described as disc-like",
-      "size": {
-        "description": "Variable; often compared to headlights or larger",
-        "apparent_size": "Basketball to car-sized"
-      },
-      "brightness": "Varies from dim glow to very bright; often comparable to vehicle headlights"
+    "physical": {
+      "features": [],
+      "morphology": "See README.md for detailed physical description"
     },
+    "abilities": [],
     "behavior": {
-      "patterns": [
-        {
-          "behavior": "Follows observers",
-          "description": "Appears to follow or chase vehicles and people",
-          "frequency": "very common"
-        },
-        {
-          "behavior": "Maintains constant distance",
-          "description": "Keeps same distance regardless of observer movement",
-          "frequency": "common"
-        },
-        {
-          "behavior": "Disappears when approached",
-          "description": "Vanishes when directly approached or pursued",
-          "frequency": "common"
-        },
-        {
-          "behavior": "Hovers over ground",
-          "description": "Appears to float or hover at low altitude",
-          "frequency": "always"
-        },
-        {
-          "behavior": "Seems intelligent",
-          "description": "Behavior suggests awareness or intent (illusion)",
-          "frequency": "reported impression"
-        }
-      ],
-      "duration": "Minutes to hours; variable",
-      "conditions": "Most commonly reported on clear nights; flat terrain"
-    },
-    "environmental_factors": {
-      "terrain": "Flat outback plains; Channel Country",
-      "weather": "Clear nights most common; temperature inversions",
-      "time": "Primarily nocturnal; occasional twilight reports",
-      "season": "Year-round, but more common in certain atmospheric conditions"
+      "activity_period": "unknown",
+      "disposition": "unknown",
+      "habitat_preference": []
     }
   },
-
   "distribution": {
-    "geographic": {
-      "primary_location": {
-        "region": "Channel Country, Queensland, Australia",
-        "town": "Boulia (primary association)",
-        "description": "Remote outback region of western Queensland",
-        "coordinates": {
-          "latitude": -22.9133,
-          "longitude": 139.9000,
-          "precision": "approximate (general region)"
-        }
-      },
-      "extent": [
-        "Western Queensland (primary)",
-        "Parts of Northern Territory (occasional reports)",
-        "Remote outback areas"
-      ]
+    "range": {
+      "description": "Unknown",
+      "continents": [],
+      "countries": [],
+      "regions": []
     },
+    "hotspots": [],
     "temporal": {
-      "aboriginal_accounts": "Predate European settlement; spiritual significance in Aboriginal culture",
-      "european_reports": "Early 20th century onward",
-      "modern_status": "Ongoing reports; still observed",
-      "frequency": "Regular reports from region; well-documented phenomenon"
+      "first_recorded": {
+        "date": "Unknown",
+        "circa": true,
+        "source": "Traditional folklore"
+      }
     }
   },
-
   "history": {
     "origins": {
-      "aboriginal_tradition": "Aboriginal peoples of the region have long-standing knowledge of the lights, attributing spiritual significance. The phenomenon is part of traditional Dreamtime stories.",
-      "european_discovery": "European settlers and travelers began reporting the lights in early 20th century",
-      "min_min_hotel": "Named after Min Min Hotel, remote outback establishment near early report locations (now ruins)"
+      "cultural_roots": "Unknown",
+      "earliest_accounts": "See README.md for historical details",
+      "folklore_connections": "Unknown"
     },
-    "timeline": [
-      {
-        "date": "Pre-1900",
-        "event": "Aboriginal traditional knowledge",
-        "significance": "Lights known to indigenous peoples; spiritual significance",
-        "source": "Oral tradition, later documented"
-      },
-      {
-        "date": "Early 1900s",
-        "event": "European settler reports",
-        "significance": "Phenomenon documented by European Australians; Min Min Hotel association",
-        "source": "Local accounts, historical records"
-      },
-      {
-        "date": "1918",
-        "event": "Min Min Hotel burns down",
-        "significance": "Hotel ruins become landmark; phenomenon retains name",
-        "source": "Historical records"
-      },
-      {
-        "date": "Mid-1900s",
-        "event": "Numerous traveler reports",
-        "significance": "Phenomenon becomes well-known; many documented encounters",
-        "source": "Local newspapers, personal accounts"
-      },
-      {
-        "date": "2003",
-        "event": "Jack Pettigrew investigation",
-        "significance": "Scientific explanation proposed: atmospheric refraction of distant lights",
-        "source": "Pettigrew's research publication"
-      },
-      {
-        "date": "Present",
-        "event": "Ongoing reports and tourism",
-        "significance": "Phenomenon continues; tourist attraction in Boulia region",
-        "source": "Contemporary accounts"
-      }
-    ]
+    "timeline": []
   },
-
-  "reports": {
+  "sightings": {
     "statistics": {
-      "documented": "hundreds over decades",
-      "credibility": "high (multiple independent witnesses, long history)",
-      "consistency": "very consistent descriptions across time and witnesses"
+      "total_documented": 0,
+      "verified": 0,
+      "disputed": 0,
+      "debunked": 0
     },
-    "witness_types": [
-      "Local residents (outback stations)",
-      "Travelers and tourists",
-      "Truck drivers",
-      "Aboriginal peoples (traditional knowledge)",
-      "Scientists and investigators"
-    ]
+    "notable": [],
+    "database_path": "./sightings/"
   },
-
-  "scientific_investigation": {
-    "pettigrew_2003": {
-      "researcher": "Professor Jack Pettigrew, University of Queensland",
-      "year": "2003",
-      "method": "Field investigation and atmospheric analysis",
-      "hypothesis": "Atmospheric refraction (Fata Morgana variant) refracts headlights and other light sources over horizon",
-      "findings": [
-        "Temperature inversions in outback create atmospheric layers",
-        "These layers can refract light over great distances (50+ km)",
-        "Headlights from vehicles or stations can appear as floating lights",
-        "Observer movement creates illusion of light following",
-        "Lights 'disappear' when refraction angle changes or source moves"
-      ],
-      "conclusion": "Most Min Min Light sightings explained by atmospheric refraction of distant artificial light sources",
-      "publication": "Various scientific presentations and media coverage"
-    },
-    "mechanism": {
-      "atmospheric_refraction": {
-        "description": "Temperature inversions bend light rays, allowing distant lights to be seen over horizon",
-        "requirements": [
-          "Flat terrain (outback plains)",
-          "Clear atmosphere",
-          "Temperature inversion layers",
-          "Distant light source (headlights, station lights)"
-        ],
-        "why_follows": "Light source is actually stationary or moving independently; atmospheric lens creates illusion of following",
-        "why_disappears": "Change in atmospheric conditions, observer angle, or source movement breaks refraction"
-      }
-    }
-  },
-
   "evidence": {
-    "testimonial": [
-      {
-        "type": "Eyewitness accounts",
-        "count": "Hundreds over decades",
-        "credibility": "High consistency across independent witnesses",
-        "status": "Well-documented"
-      }
-    ],
-    "photographic": [
-      {
-        "type": "Photographs and videos",
-        "description": "Some photographs and videos exist; show lights but difficult to analyze conclusively",
-        "status": "Documented but not conclusive"
-      }
-    ],
-    "scientific": [
-      {
-        "type": "Atmospheric measurements",
-        "description": "Pettigrew's investigation documented temperature inversions consistent with refraction hypothesis",
-        "status": "Supporting evidence for refraction explanation"
-      }
-    ]
+    "physical": [],
+    "photographic": [],
+    "video": [],
+    "audio": [],
+    "trace": []
   },
-
   "theories": {
-    "scientific": [
-      {
-        "name": "Atmospheric Refraction (Pettigrew)",
-        "description": "Temperature inversions refract distant lights (headlights, stations) over horizon, creating illusion of floating, following lights",
-        "proponents": ["Professor Jack Pettigrew", "Atmospheric scientists"],
-        "evidence": [
-          "Temperature inversions documented in region",
-          "Mechanism consistent with Fata Morgana",
-          "Explains all major characteristics",
-          "Recreatable conditions"
-        ],
-        "status": "Leading scientific explanation",
-        "limitations": "Some reports difficult to explain (pre-automobile era, very remote locations)"
-      }
-    ],
-    "alternative": [
-      {
-        "name": "Bioluminescence",
-        "description": "Glowing organisms or chemical reactions",
-        "problems": [
-          "No known organisms produce such bright light",
-          "Doesn't explain behavior",
-          "Outback environment inhospitable"
-        ],
-        "status": "Unlikely"
-      },
-      {
-        "name": "Piezoelectric effects",
-        "description": "Tectonic stress creating electrical phenomena",
-        "problems": [
-          "Queensland outback not particularly seismically active",
-          "No correlation with seismic events",
-          "Doesn't explain following behavior"
-        ],
-        "status": "Unlikely"
-      },
-      {
-        "name": "Ball lightning",
-        "description": "Rare electrical phenomenon",
-        "problems": [
-          "Ball lightning very rare",
-          "Doesn't explain frequency or behavior",
-          "No associated storms"
-        ],
-        "status": "Very unlikely"
-      }
-    ],
-    "cultural": [
-      {
-        "name": "Aboriginal spiritual interpretation",
-        "description": "Traditional belief in spiritual nature of lights",
-        "significance": "Important cultural meaning; predates scientific explanation",
-        "note": "Cultural interpretation and scientific explanation can coexist"
-      }
-    ]
+    "paranormal": [],
+    "scientific": [],
+    "skeptical": []
   },
-
-  "cultural_sensitivity": {
-    "aboriginal_significance": {
-      "cultures": ["Various Aboriginal groups of western Queensland"],
-      "traditional_knowledge": "The lights are part of Dreamtime stories and traditional knowledge",
-      "spiritual_meaning": "Often interpreted as spirits or omens",
-      "respect": "Scientific explanations should acknowledge and respect Aboriginal cultural interpretations",
-      "note": "Aboriginal knowledge of phenomenon predates European settlement by thousands of years"
-    },
-    "guidelines": [
-      "Acknowledge Aboriginal traditional knowledge",
-      "Do not dismiss cultural interpretations",
-      "Recognize phenomenon's place in Aboriginal culture",
-      "Consult with local Aboriginal communities when appropriate"
-    ]
-  },
-
   "cultural": {
-    "tourism": {
-      "boulia": "Town of Boulia markets itself as 'Capital of the Min Min'; annual Min Min Festival",
-      "attraction": "Tourists visit region hoping to witness phenomenon",
-      "economy": "Modest tourism boost to remote region"
+    "folklore": {
+      "traditions": [],
+      "stories": [],
+      "beliefs": "See README.md for cultural context"
     },
-    "australian_folklore": {
-      "status": "Well-known Australian outback mystery",
-      "media": "Featured in documentaries, books, and media about Australian mysteries",
-      "cultural_icon": "Part of Australian outback mythology and identity"
+    "popular_culture": {
+      "literature": [],
+      "film_tv": [],
+      "games": [],
+      "other": []
     }
   },
-
-  "sources": [
-    {
-      "id": "pettigrew-2003",
-      "type": "scientific investigation",
-      "title": "Min Min Lights investigation",
-      "authors": ["Jack Pettigrew"],
-      "affiliation": "University of Queensland",
-      "date": "2003",
-      "notes": "Atmospheric refraction explanation"
-    },
-    {
-      "id": "aboriginal-oral-tradition",
-      "type": "traditional knowledge",
-      "title": "Aboriginal Dreamtime stories",
-      "notes": "Traditional knowledge predating European settlement"
-    },
-    {
-      "id": "historical-accounts",
-      "type": "historical records",
-      "title": "Early 20th century reports",
-      "notes": "Settler and traveler accounts from Queensland outback"
-    }
-  ]
+  "research": {
+    "researchers": [],
+    "organizations": [],
+    "ongoing_studies": "None documented"
+  },
+  "sources": []
 }
