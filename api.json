@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/min-min-lights",
     "maintainers": [
       {
@@ -16,111 +16,258 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "min-min-lights",
-    "name": "Min Min Lights",
-    "aliases": [],
+    "name": "Min Min Light",
+    "aliases": [
+      { "name": "Min Min", "language": "English", "region": "Australian outback" }
+    ],
     "category": "ATMOSPHERIC_PHENOMENON",
-    "subcategory": "| Status | Notes |",
+    "subcategory": "Anomalous light / mirage",
     "tags": [
-      "folklore",
-      "mythology"
+      "australia",
+      "outback",
+      "queensland",
+      "atmospheric-phenomenon",
+      "mirage",
+      "fata-morgana",
+      "ghost-light",
+      "unexplained-lights"
     ],
     "status": "documented",
     "description": {
-      "summary": "The Min Min Lights are a mysterious light phenomenon reported in the Australian outback, particularly in the Channel Country region of Queensland near Boulia.",
-      "full": "The Min Min Lights are a mysterious light phenomenon reported in the Australian outback, particularly in the Channel Country region of Queensland near Boulia. Witnesses describe floating lights, usually white but sometimes colored, that seem to follow or chase vehicles and people, hovering over the ground and maintaining a constant distance. The lights disappear when directly approached."
+      "summary": "An anomalous light phenomenon reported across the Australian outback — most famously near Boulia in Queensland's Channel Country — and now widely attributed by physicist Jack Pettigrew (2003) to an inferior-mirage Fata Morgana effect over cool, still inland air.",
+      "full": "The Min Min light is an unexplained light phenomenon reported across the Australian outback. The classic location is the Channel Country of western Queensland — particularly the Boulia–Winton area on the road between Boulia and Winton — but reports extend from Brewarrina in western New South Wales to as far north as Boulia, and to Yunta in South Australia and the Pilbara in Western Australia. Witnesses describe fuzzy, disc-shaped lights, usually white but sometimes coloured, that hover just above the horizon, follow vehicles or people at a constant distance, and disappear when approached or fired on. In a March 2003 paper in Clinical and Experimental Optometry, neuroscientist Jack Pettigrew of the University of Queensland argued that the Min Min light is a Fata Morgana mirage in which distant lights — homestead windows, car headlights, even campfires — are refracted by a strong temperature inversion over the cold ground of inland Australia, appearing close, strange, and persistent. Aboriginal traditions of the area incorporate the lights in their own terms; the name itself is sometimes traced to the Min Min Hotel ruins between Boulia and Winton, but neither this nor an Aboriginal-language origin has been firmly established."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "English Australian; the name's origin is uncertain. Wikipedia notes possible derivation from the Min Min Hotel (a former staging post between Boulia and Winton, near which a 1918 sighting was reported) or from an Aboriginal-language word, but neither connection has been substantiated.",
+      "meaning": "Unknown",
+      "first_use": "Reportedly used in regional Queensland from the late 19th and early 20th centuries"
     }
   },
+
   "classification": {
     "taxonomy": {
       "category": "ATMOSPHERIC_PHENOMENON",
-      "type": "| Status | Notes |",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "type": "Anomalous-light phenomenon",
+      "subtype": "Inferior-mirage / Fata Morgana refraction",
+      "variant": "Australian outback"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "marfa-lights", "name": "Marfa Lights", "relationship": "similar", "description": "West Texas anomalous lights with similar mirage explanations" },
+      { "id": "hessdalen-lights", "name": "Hessdalen Lights", "relationship": "similar", "description": "Norwegian valley anomalous lights" },
+      { "id": "brown-mountain-lights", "name": "Brown Mountain Lights", "relationship": "similar", "description": "North Carolina anomalous lights" },
+      { "id": "paulding-light", "name": "Paulding Light", "relationship": "similar", "description": "Michigan anomalous light shown to be vehicle headlights" },
+      { "id": "will-o-wisp", "name": "Will-o'-the-Wisp", "relationship": "similar", "description": "European folkloric night-light tradition" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "coloration": ["white (most common)", "yellow", "red", "green", "blue"],
+      "features": [
+        { "feature": "Fuzzy disc shape", "description": "Witnesses typically describe fuzzy, disc-shaped or rounded lights hovering just above the horizon", "frequency": "always" },
+        { "feature": "Constant distance", "description": "The lights appear to maintain a constant distance from the observer, following or paralleling vehicles", "frequency": "common" },
+        { "feature": "Variable brightness", "description": "Brightness varies from dim points to bright enough to cast shadows on nearby objects", "frequency": "common" },
+        { "feature": "Sudden disappearance", "description": "The lights vanish when approached directly or under changes in air conditions", "frequency": "common" }
+      ]
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Apparent following / paralleling", "description": "Witnesses report the light keeping pace with their vehicle or party", "frequency": "common", "evidence_level": "documented" },
+      { "ability": "Apparent invariance under shooting", "description": "Folklore reports the light appearing unaffected by gunfire", "frequency": "occasional", "evidence_level": "folklore" }
+    ],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "nocturnal",
+      "disposition": "neutral",
+      "social_structure": "solitary",
+      "habitat_preference": ["flat outback country with strong nocturnal temperature inversions", "open horizons in the Channel Country", "stretches of unsealed road at night"],
+      "patterns": [
+        "Most reports occur at night during cool, still conditions",
+        "Reports cluster on long flat sight-lines (consistent with Pettigrew's mirage hypothesis)",
+        "Sightings recur in well-known stretches such as the Boulia–Winton road"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "Reports range across outback Australia from western New South Wales (Brewarrina) north to Boulia in northern Queensland, with additional sightings in Yunta (South Australia) and the Pilbara (Western Australia). The classic location is the Channel Country of western Queensland.",
+      "continents": ["Oceania"],
+      "countries": ["Australia"],
+      "regions": [
+        "Channel Country (western Queensland)",
+        "Outback Queensland",
+        "Western New South Wales",
+        "South Australia",
+        "Pilbara, Western Australia"
+      ]
     },
-    "hotspots": [],
+    "hotspots": [
+      {
+        "name": "Boulia, Queensland",
+        "location": {
+          "description": "Boulia township and surrounding Channel Country roads (notably the Boulia–Winton road)",
+          "country": "Australia",
+          "region": "Queensland",
+          "coordinates": { "latitude": -22.9106, "longitude": 139.9006 }
+        },
+        "peak_period": "Late 19th c. – present",
+        "notes": "Classic Min Min country; the Boulia visitor centre operates a 'Min Min Encounter' attraction"
+      },
+      {
+        "name": "Min Min Hotel ruins",
+        "location": {
+          "description": "Site of the former Min Min Hotel staging post between Boulia and Winton",
+          "country": "Australia",
+          "region": "Queensland",
+          "coordinates": { "latitude": -22.6, "longitude": 141.0 }
+        },
+        "peak_period": "c. 1918",
+        "notes": "Reported 1918 sighting near the hotel ruins; possible source of the name"
+      }
+    ],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
+        "date": "Pre-contact (Aboriginal traditions); reported in European-language sources from the late 19th c.",
         "circa": true,
-        "source": "Traditional folklore"
-      }
+        "source": "Aboriginal oral tradition; early European-Australian outback reports"
+      },
+      "peak_activity_periods": [
+        { "period": "1918", "description": "Widely-cited early 20th-century sighting near the Min Min Hotel between Boulia and Winton" },
+        { "period": "2003–present", "description": "Pettigrew's optometry paper and subsequent media coverage drive renewed interest" }
+      ]
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Aboriginal traditions of the Channel Country incorporate anomalous lights into the broader spiritual landscape; the European-Australian Min Min tradition develops as a settler folkloric tradition from the late 19th century.",
+      "earliest_accounts": "Aboriginal oral traditions; early 20th-century European-Australian reports including the c. 1918 Min Min Hotel area incident.",
+      "folklore_connections": "Connected to the global tradition of ghost-lights (will-o'-the-wisp, ignis fatuus) and to other documented anomalous-light phenomena (Marfa, Hessdalen, Paulding)."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "1918-01-01", "event": "Reported sighting near the Min Min Hotel ruins between Boulia and Winton, often cited as the origin of the name", "significance": "Anchor early 20th-century sighting", "source": "Wikipedia, citing regional folklore sources" },
+      { "date": "2003-03-01", "event": "Jack Pettigrew publishes 'The Min Min light and the Fata Morgana' in Clinical and Experimental Optometry 86(2)", "significance": "Foundational scientific paper attributing the phenomenon to Fata Morgana refraction", "source": "Pettigrew, J. D. (2003)" }
+    ],
+    "modern_era": "The Min Min light is one of the better-studied anomalous-light phenomena. Pettigrew's 2003 Fata Morgana hypothesis is widely accepted in the scientific literature, though witnesses continue to report new sightings and the cultural significance of the lights — both for Aboriginal and settler Australians — endures."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
       "verified": 0,
       "disputed": 0,
-      "debunked": 0
+      "debunked": 0,
+      "date_range": { "earliest": "Late 19th c.", "latest": "2020s" }
     },
     "notable": [],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": [
+      {
+        "id": "min-min-lights-evidence-pettigrew-2003",
+        "type": "scientific paper",
+        "name": "The Min Min light and the Fata Morgana (Pettigrew, 2003)",
+        "date": "2003-03",
+        "description": "Peer-reviewed paper by Jack Pettigrew (University of Queensland) in Clinical and Experimental Optometry 86(2) attributing Min Min light sightings to Fata Morgana refraction over inverted air.",
+        "status": "verified",
+        "analysis": "Reproduces the Min Min effect experimentally with distant headlights and a temperature inversion; the explanation is widely accepted in the scientific literature.",
+        "source": "Pettigrew, J. D. (2003), Clinical and Experimental Optometry 86(2): 109–120"
+      }
+    ]
   },
+
   "theories": {
-    "paranormal": [],
-    "scientific": [],
-    "skeptical": []
+    "paranormal": [
+      {
+        "name": "Spirit / Dreaming-related explanations",
+        "description": "Aboriginal traditions of the Channel Country incorporate anomalous lights into local Dreaming and spiritual landscapes; settler folklore frames the lights as the spirits of the dead or as warnings.",
+        "proponents": [],
+        "evidence_cited": ["Aboriginal oral tradition", "Settler folklore from the Boulia region"]
+      }
+    ],
+    "scientific": [
+      {
+        "name": "Fata Morgana mirage (Pettigrew, 2003)",
+        "description": "Cool inland air over warmer ground creates a strong nocturnal temperature inversion that acts as a refractive duct, carrying images of distant lights (homestead windows, car headlights, even campfires) tens or hundreds of kilometres along the horizon and rendering them apparently close, hovering, and persistent.",
+        "proponents": ["Jack Pettigrew (University of Queensland)"],
+        "evidence_cited": ["Field reproduction with distant headlights and an inversion layer", "Geographic concentration of reports along long, flat horizons", "Known meteorological conditions of the Channel Country at night"]
+      },
+      {
+        "name": "Bioluminescent insects (subsidiary)",
+        "description": "Pettigrew also entertained a subsidiary hypothesis that some sightings might involve swarming insects whose luminescence is enhanced by local fungi; this has not been substantiated by specimen capture.",
+        "proponents": ["Jack Pettigrew"],
+        "evidence_cited": ["Anecdotal accounts of small, slowly-moving lights"]
+      }
+    ],
+    "skeptical": [
+      {
+        "name": "Misidentified terrestrial light sources",
+        "description": "Many sightings can be accounted for as misidentified vehicle headlights, homestead lights, or camp-fires seen at extreme distance under unusual atmospheric conditions; the Fata Morgana effect simply makes ordinary lights look strange.",
+        "proponents": ["Jack Pettigrew", "Various Australian skeptics"],
+        "evidence_cited": ["Pettigrew's 2003 reproductions", "Comparable explanations for the Marfa Lights and Paulding Light"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Aboriginal Channel Country traditions incorporating anomalous lights",
+        "European-Australian settler folklore of the Boulia–Winton area"
+      ],
+      "stories": [
+        "Folkloric warning that those who chase the Min Min light will not return",
+        "1918 Min Min Hotel reports between Boulia and Winton"
+      ],
+      "beliefs": "Within outback culture the Min Min light is widely treated as a real (if unexplained) experience; the Pettigrew hypothesis has now joined folklore as the most-cited explanation."
+    },
+    "indigenous": {
+      "cultures": ["Aboriginal peoples of the Channel Country"],
+      "significance": "The Min Min phenomenon is incorporated into Aboriginal traditions of the region and should not be reduced solely to settler folklore.",
+      "sensitivity_note": "Specific Aboriginal interpretations of the lights are place- and community-specific and should be consulted with the relevant communities rather than generalised.",
+      "respect_guidelines": "Defer to local Aboriginal communities for the interpretation of lights in their own country; do not conflate Aboriginal tradition with European-Australian folklore."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
+      "literature": [
+        "Min Min Light: The Visitor Who Never Arrives — Maureen Kozicka (1994)",
+        "Numerous outback travel writings"
+      ],
+      "film_tv": [
+        "Min Min: The Edge of Sanity (1991)",
+        "Various Australian documentary treatments of the phenomenon"
+      ],
       "games": [],
-      "other": []
+      "music": [],
+      "other": [
+        "Min Min Encounter visitor centre, Boulia, Queensland",
+        "Min Min light incorporated into outback tourism branding"
+      ]
     }
   },
+
   "research": {
-    "researchers": [],
-    "organizations": [],
-    "ongoing_studies": "None documented"
+    "researchers": [
+      { "name": "Jack Pettigrew", "affiliation": "University of Queensland (neuroscience)", "contribution": "2003 Fata Morgana hypothesis, the leading scientific explanation", "period": "2000s" },
+      { "name": "Maureen Kozicka", "affiliation": "Independent Australian author", "contribution": "Min Min Light: The Visitor Who Never Arrives (1994), major folkloric synthesis", "period": "1990s" }
+    ],
+    "organizations": [
+      { "name": "Min Min Encounter (Boulia Shire Council)", "url": "https://www.minminencounter.com.au", "focus": "Heritage interpretation of the Min Min light at Boulia, Queensland" }
+    ],
+    "ongoing_studies": "Pettigrew's 2003 paper remains the principal scientific reference; no major active research programme is documented."
   },
-  "sources": []
+
+  "sources": [
+    { "id": "pettigrew-2003", "type": "paper", "title": "The Min Min light and the Fata Morgana", "authors": ["Jack D. Pettigrew"], "publication": "Clinical and Experimental Optometry 86(2): 109–120", "date": "2003-03" },
+    { "id": "kozicka-1994", "type": "book", "title": "The Mystery of the Min Min Light", "authors": ["Maureen Kozicka"], "publication": "Bolton Imprint", "date": "1994" },
+    { "id": "wikipedia-min-min", "type": "website", "title": "Min Min light", "url": "https://en.wikipedia.org/wiki/Min_Min_light", "publication": "Wikipedia", "accessed": "2026-05-07" }
+  ]
 }
